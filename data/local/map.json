@@ -1,0 +1,13 @@
+{
+  "map_id": "plaza_p2_base_map_v1",
+  "url": "base_map.jpg",
+  "width": 5501,
+  "height": 4469,
+  "map_file": "base_map.jpg",
+  "map_sha256": "c282488af6f18e7edce020c46aca563fc647404bdcd365acc7c76b248e1b6cfb",
+  "coordinate_system": "original_image_pixels, origin top_left, x right, y down",
+  "source": "P2 交付的 base_map.jpg（P2_to_P3_delivery）",
+  "gsd_m_per_px": 0.0051246,
+  "up_bearing_deg_clockwise_from_north": -10.081,
+  "georeference_note": "gsd / 朝向两栏由 tools/p2_stitch/georeference.py 用 35 张原片的 XMP GPS 拟合，只是量级参考（见 georeference.json）"
+}

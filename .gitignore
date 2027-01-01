@@ -1,0 +1,18 @@
+# 依赖（本项目零依赖，一般不会出现）
+node_modules/
+
+# 生成的样例底图，用 node server/main.mjs --mock 会自动生成
+data/samples/*.png
+
+# data/local/ 放真实素材（我们拼的底图、重算的四角、P4 的成片），是要交付的一部分，进仓库；
+# 其他大文件（P1 原片、原视频）不要放进来
+
+# 运行日志与录屏
+*.log
+recordings/
+
+# tools/p2_stitch 是 Python 脚本，字节码缓存不进仓库
+__pycache__/
+*.pyc
+
+.DS_Store

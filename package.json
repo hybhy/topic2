@@ -1,0 +1,20 @@
+{
+  "name": "p6-web-overlay",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "广场航拍拼接与局部视频更新 · P6 网页叠加与集成",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "mock": "node server/main.mjs --mock",
+    "real": "node server/main.mjs --mock --real",
+    "api": "node server/main.mjs --api http://10.64.1.200:8080",
+    "start": "node server/main.mjs --api http://10.64.1.200:8080",
+    "check": "node tools/check_materials.mjs data/local",
+    "test": "node --test",
+    "evidence": "node tools/capture_evidence.mjs",
+    "record": "node tools/record_demo.mjs"
+  }
+}

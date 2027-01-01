@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>广场航拍 · 局部视频更新（P6 网页叠加）</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="title">
+      <strong>广场航拍 · 局部视频更新</strong>
+      <span class="sub">P6 网页叠加与集成</span>
+      <span id="badge-replay" class="badge" hidden>录像回放</span>
+    </div>
+    <div class="controls">
+      <button id="btn-play" title="从片头播放（空格）">播放</button>
+      <button id="btn-replay" title="从头重播（播放中按空格）">重播</button>
+      <button id="btn-stop" title="停止发送，恢复底图">停止</button>
+      <button id="btn-retry" title="重新读取片段信息并连接" hidden>重试</button>
+      <span class="sep"></span>
+      <label class="toggle" title="四角边框"><input type="checkbox" id="chk-border" checked>边框</label>
+      <label class="toggle" title="A/B/C/D 及其底图像素坐标；接口给了经纬度时一并显示"><input type="checkbox" id="chk-labels" checked>坐标标签</label>
+      <span class="sep"></span>
+      <button id="btn-fit" title="整张底图装进窗口（快捷键 0）">整图</button>
+      <select id="fault" hidden title="模拟异常（仅开发服务器 mock 模式）">
+        <option value="none">正常</option>
+        <option value="version">模拟：底图版本错误</option>
+        <option value="corners">模拟：错误四角</option>
+        <option value="nocorners">模拟：定位无效（四角为空）</option>
+      </select>
+    </div>
+  </header>
+
+  <main id="stage">
+    <canvas id="gl"></canvas>
+    <svg id="overlay" xmlns="http://www.w3.org/2000/svg"></svg>
+    <div id="notice" class="notice" hidden><span></span><button title="关闭">×</button></div>
+    <div id="loading" class="loading" hidden>底图加载中…</div>
+  </main>
+
+  <footer class="bar status">
+    <span id="state" class="state" data-state="idle">未连接</span>
+    <span id="message" class="grow"></span>
+    <span id="meta" class="dim"></span>
+    <span id="cursor" class="dim"></span>
+    <span id="zoom" class="dim"></span>
+  </footer>
+  <div id="progress" class="progress" hidden><i></i></div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
